@@ -12,7 +12,7 @@ from auth import (
 )
 from post_rout import post_router
 
-Base.metadata.create_all(bind=engine)
+
 
 
 app = FastAPI(

@@ -33,10 +33,6 @@ class User(Base):
         nullable=False
     )
 
-    is_active: Mapped[bool] = mapped_column(
-        Boolean,
-        default=True
-    )
 
     role: Mapped[str] = mapped_column(
         String(20),
@@ -47,6 +43,7 @@ class User(Base):
         "Post",
         back_populates="owner"
     )
+     
 
 
 class Post(Base):
